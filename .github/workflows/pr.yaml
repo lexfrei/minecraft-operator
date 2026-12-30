@@ -61,7 +61,7 @@ jobs:
         uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10
         with:
           # renovate: datasource=github-releases depName=golangci/golangci-lint
-          version: v2.15.0
+          version: v2.16.0
 
       - name: Run markdownlint
         uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25
